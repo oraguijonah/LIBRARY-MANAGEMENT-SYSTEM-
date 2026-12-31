@@ -13,7 +13,7 @@ app.use(userRouter)
 app.use(bookRouter)
 app.use(borrowRouter)
 
-app.get("/", (req, res) => { res.send("Hello World!") });
+app.get("/", (req, res) => { res.send("xup bro how's work today, did u people arrange store today?") });
 
 // multer err handling
 app.use((err, req, res, next) => {
